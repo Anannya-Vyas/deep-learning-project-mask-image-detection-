@@ -1,0 +1,234 @@
+.container {
+  min-height: 100dvh;
+  padding: 24px 16px 100px;
+  background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.loading {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: 48px;
+}
+
+.header {
+  text-align: center;
+  padding: 16px 0;
+}
+
+.emoji {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: var(--color-text-muted);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.suggestionGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.suggestionCard {
+  background: var(--color-surface);
+  border: 2px solid transparent;
+  border-radius: var(--radius);
+  padding: 12px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.suggestionCard:hover {
+  border-color: var(--color-primary);
+}
+
+.suggestionCard.selected {
+  border-color: var(--color-success);
+  background: color-mix(in srgb, var(--color-success) 10%, var(--color-surface));
+}
+
+.suggestionCard:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.foodName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.gutScore {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.reason {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.searchInput {
+  background: var(--color-surface);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  font-size: 16px;
+  color: var(--color-text);
+  width: 100%;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.searchInput:focus {
+  border-color: var(--color-primary);
+}
+
+.searchResults {
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.searchResult {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  width: 100%;
+  background: transparent;
+  color: var(--color-text);
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  cursor: pointer;
+  transition: background 0.1s;
+}
+
+.searchResult:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+.searchResult:last-child {
+  border-bottom: none;
+}
+
+.selectedMeals {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.selectedMeal {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.selectedMeal > span:first-child {
+  flex: 1;
+}
+
+.mealTime {
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.removeBtn {
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: color 0.1s;
+}
+
+.removeBtn:hover {
+  color: var(--color-danger);
+}
+
+.actions {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px;
+  background: var(--color-bg);
+  border-top: 1px solid rgba(255,255,255,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.submitBtn {
+  background: var(--color-primary);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px;
+  border-radius: var(--radius);
+  width: 100%;
+  transition: opacity 0.15s;
+}
+
+.submitBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.submitBtn:not(:disabled):hover {
+  opacity: 0.9;
+}
+
+.skipBtn {
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  padding: 8px;
+  width: 100%;
+}
+
+.skipBtn:hover {
+  color: var(--color-text);
+}

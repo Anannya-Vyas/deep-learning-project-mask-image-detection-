@@ -1,0 +1,120 @@
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.emoji { font-size: 24px; }
+
+.title {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.duration {
+  font-size: 13px;
+  color: var(--color-primary-light);
+  background: rgba(108,99,255,0.15);
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.instructions {
+  font-size: 14px;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.benefit {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+.timer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.progressRing {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.trackCircle {
+  fill: none;
+  stroke: rgba(255,255,255,0.1);
+  stroke-width: 8;
+}
+
+.progressCircle {
+  fill: none;
+  stroke: var(--color-primary);
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: stroke-dasharray 1s linear;
+}
+
+.timerText {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.doneBtn {
+  background: var(--color-success);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: var(--radius);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.startBtn {
+  background: var(--color-primary);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: var(--radius);
+  width: 100%;
+}
+
+.skipBtn {
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 13px;
+  padding: 8px;
+  width: 100%;
+}

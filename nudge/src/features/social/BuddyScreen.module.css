@@ -1,0 +1,150 @@
+.container {
+  padding: 24px 16px;
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.loading { color: var(--color-text-muted); padding: 48px; text-align: center; }
+
+.title { font-size: 24px; font-weight: 700; color: var(--color-text); }
+.subtitle { font-size: 15px; color: var(--color-text-muted); }
+
+.noBuddy { display: flex; flex-direction: column; gap: 16px; }
+
+.inviteSection, .connectSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.primaryBtn {
+  background: var(--color-primary);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: var(--radius);
+  width: 100%;
+}
+
+.codeDisplay {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--color-surface);
+  padding: 12px 16px;
+  border-radius: var(--radius);
+}
+
+.codeLabel { font-size: 13px; color: var(--color-text-muted); }
+.code { font-size: 24px; font-weight: 800; color: var(--color-primary); letter-spacing: 4px; flex: 1; }
+
+.copyBtn {
+  background: transparent;
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.divider {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 13px;
+  position: relative;
+}
+
+.codeInput {
+  background: var(--color-surface);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-align: center;
+  letter-spacing: 4px;
+  width: 100%;
+  outline: none;
+}
+
+.codeInput:focus { border-color: var(--color-primary); }
+
+.buddyView { display: flex; flex-direction: column; gap: 16px; }
+
+.streakBattle {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.battleTitle { font-size: 16px; font-weight: 700; color: var(--color-text); }
+
+.streakRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.streakPlayer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.playerLabel { font-size: 12px; color: var(--color-text-muted); text-transform: uppercase; }
+.streakBar { font-size: 16px; letter-spacing: 2px; }
+.streakCount { font-size: 14px; font-weight: 700; color: var(--color-text); }
+.vs { font-size: 14px; font-weight: 800; color: var(--color-text-muted); }
+
+.nudgeMsg {
+  font-size: 13px;
+  color: var(--color-warning);
+  text-align: center;
+  font-style: italic;
+}
+
+.scoreRow { display: flex; gap: 12px; }
+
+.scoreCard {
+  flex: 1;
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.scoreLabel { font-size: 12px; color: var(--color-text-muted); }
+.scoreValue { font-size: 22px; font-weight: 800; color: var(--color-text); }
+
+.encourageBtn {
+  background: var(--color-success);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 14px;
+  border-radius: var(--radius);
+  width: 100%;
+  transition: opacity 0.15s;
+}
+
+.encourageBtn.encouraged { background: var(--color-surface); color: var(--color-text-muted); }
+.encourageBtn:disabled { cursor: not-allowed; }
+
+.disconnectBtn {
+  background: transparent;
+  color: var(--color-danger);
+  font-size: 13px;
+  padding: 8px;
+  width: 100%;
+}

@@ -1,0 +1,97 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(15, 15, 26, 0.97);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  /* Prevent interaction with anything beneath */
+  pointer-events: all;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 360px;
+  width: 100%;
+  text-align: center;
+}
+
+.creatureWrapper {
+  animation: bounce 1s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.message {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.4;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.ateBtn {
+  background: var(--color-success);
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 16px;
+  border-radius: var(--radius-lg);
+  width: 100%;
+  transition: opacity 0.15s, transform 0.1s;
+}
+
+.ateBtn:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+.skipBtn {
+  background: var(--color-warning);
+  color: #1a1a2e;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: var(--radius);
+  width: 100%;
+  transition: opacity 0.15s;
+}
+
+.skipBtn:hover {
+  opacity: 0.9;
+}
+
+.snoozeBtn {
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 13px;
+  padding: 8px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.snoozeBtn:hover {
+  color: var(--color-text);
+}
+
+.snoozeWarning {
+  font-size: 11px;
+  color: var(--color-danger);
+}

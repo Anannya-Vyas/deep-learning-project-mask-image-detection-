@@ -1,0 +1,173 @@
+.wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  image-rendering: pixelated;
+}
+
+.glow {
+  position: absolute;
+  border-radius: 0; /* blocky glow */
+  pointer-events: none;
+  animation: glowPulse 2s steps(4) infinite;
+}
+
+@keyframes glowPulse {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.05); }
+}
+
+.mob {
+  position: relative;
+  z-index: 1;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  filter: drop-shadow(3px 3px 0px rgba(0,0,0,0.8));
+}
+
+/* ── State animations (blocky/stepped) ───────────────────────── */
+
+.anim_healthy, .anim_happy {
+  animation: mcBounce 0.8s steps(4) infinite;
+}
+
+@keyframes mcBounce {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.anim_hungry {
+  animation: mcShake 0.4s steps(2) infinite;
+}
+
+@keyframes mcShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.anim_sad, .anim_tired {
+  animation: mcDroop 2s steps(3) infinite;
+}
+
+@keyframes mcDroop {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(4px); }
+}
+
+.anim_sick {
+  animation: mcWobble 0.6s steps(3) infinite;
+}
+
+@keyframes mcWobble {
+  0%, 100% { transform: rotate(0deg); }
+  33% { transform: rotate(-4deg); }
+  66% { transform: rotate(4deg); }
+}
+
+.anim_anxious {
+  animation: mcJitter 0.2s steps(2) infinite;
+}
+
+@keyframes mcJitter {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-3px, -2px); }
+}
+
+.anim_celebrating {
+  animation: mcCelebrate 0.4s steps(2) infinite alternate;
+}
+
+@keyframes mcCelebrate {
+  0% { transform: scale(1) rotate(-4deg); }
+  100% { transform: scale(1.08) rotate(4deg); }
+}
+
+.anim_evolving {
+  animation: mcEvolve 0.5s steps(3) infinite;
+}
+
+@keyframes mcEvolve {
+  0%, 100% { transform: scale(1); filter: drop-shadow(3px 3px 0 #000) brightness(1); }
+  50% { transform: scale(1.1); filter: drop-shadow(3px 3px 0 #000) brightness(2); }
+}
+
+.anim_sleeping {
+  animation: mcBreathe 3s steps(2) infinite;
+}
+
+@keyframes mcBreathe {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(1.03); }
+}
+
+.anim_bloated {
+  animation: mcPuff 1.5s steps(3) infinite;
+}
+
+@keyframes mcPuff {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06) scaleX(1.04); }
+}
+
+.anim_accessorized {
+  animation: mcStrut 1s steps(4) infinite;
+}
+
+@keyframes mcStrut {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-6px) rotate(-3deg); }
+  75% { transform: translateY(-6px) rotate(3deg); }
+}
+
+/* ── State label (Minecraft tooltip) ─────────────────────────── */
+
+.stateLabel {
+  font-family: 'Press Start 2P', monospace;
+  color: #FFF;
+  text-shadow: 1px 1px 0 #000, -1px -1px 0 #000;
+  background: rgba(0, 0, 16, 0.85);
+  border: 2px solid #5000A0;
+  padding: 4px 8px;
+  margin-top: 6px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 2;
+}
+
+/* ── Particles ────────────────────────────────────────────────── */
+
+.particles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.mcParticle {
+  position: absolute;
+  image-rendering: pixelated;
+  animation: mcParticleFly 1s steps(8) infinite;
+}
+
+@keyframes mcParticleFly {
+  0% { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(0, -30px) scale(0); opacity: 0; }
+}
+
+/* ── Shadow ───────────────────────────────────────────────────── */
+
+.shadow {
+  image-rendering: pixelated;
+  filter: blur(2px);
+  animation: shadowPulse 0.8s steps(4) infinite;
+}
+
+@keyframes shadowPulse {
+  0%, 100% { transform: scaleX(1); opacity: 0.6; }
+  50% { transform: scaleX(0.8); opacity: 0.3; }
+}

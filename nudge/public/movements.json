@@ -1,0 +1,178 @@
+[
+  {
+    "id": "slow-walk",
+    "name": "Slow Walk",
+    "durationMin": 10,
+    "context": "post-dinner",
+    "instructions": "Walk at a comfortable pace, outdoors or indoors. Keep your back straight and breathe naturally.",
+    "benefit": "Aids gastric emptying and reduces bloating after heavy meals."
+  },
+  {
+    "id": "left-side-lying",
+    "name": "Left-Side Lying",
+    "durationMin": 5,
+    "context": "post-lunch",
+    "instructions": "Lie on your left side with knees slightly bent. Breathe deeply and relax.",
+    "benefit": "Uses gravity to aid digestion. The stomach curves left, so this position helps food move through."
+  },
+  {
+    "id": "vajrasana",
+    "name": "Vajrasana (Sitting on Heels)",
+    "durationMin": 7,
+    "context": "post-lunch",
+    "instructions": "Kneel and sit back on your heels. Keep your back straight. Place hands on thighs. Breathe slowly.",
+    "benefit": "Traditional Ayurvedic practice — the only yoga pose recommended immediately after eating. Improves digestion."
+  },
+  {
+    "id": "cat-cow-stretch",
+    "name": "Cat-Cow Stretch",
+    "durationMin": 3,
+    "context": "post-breakfast",
+    "instructions": "On hands and knees: inhale and arch your back (cow), exhale and round your spine (cat). Repeat 10 times.",
+    "benefit": "Gentle yoga flow that wakes up the digestive system and relieves morning stiffness."
+  },
+  {
+    "id": "deep-breathing",
+    "name": "Deep Breathing (Pranayama)",
+    "durationMin": 3,
+    "context": "desk",
+    "instructions": "Inhale for 4 counts, hold for 4 counts, exhale for 6 counts. Repeat 10 times.",
+    "benefit": "Activates the parasympathetic nervous system, reducing stress that worsens gut symptoms."
+  },
+  {
+    "id": "pawanmuktasana",
+    "name": "Pawanmuktasana (Wind-Relieving Pose)",
+    "durationMin": 3,
+    "context": "post-dinner",
+    "instructions": "Lie on your back. Hug both knees to your chest. Rock gently side to side. Hold for 30 seconds.",
+    "benefit": "Massages the digestive organs and relieves trapped gas and bloating."
+  },
+  {
+    "id": "wall-sit",
+    "name": "Wall Sit",
+    "durationMin": 2,
+    "context": "desk",
+    "instructions": "Stand with your back against a wall. Slide down until thighs are parallel to the floor. Hold for 30-60 seconds.",
+    "benefit": "Improves circulation after long sitting periods. Gentle core engagement."
+  },
+  {
+    "id": "neck-shoulder-rolls",
+    "name": "Neck & Shoulder Rolls",
+    "durationMin": 2,
+    "context": "desk",
+    "instructions": "Slowly roll your neck in a circle 5 times each direction. Then roll shoulders forward and backward 10 times.",
+    "benefit": "Releases tension that affects gut health through the stress-gut connection."
+  },
+  {
+    "id": "forward-fold",
+    "name": "Standing Forward Fold",
+    "durationMin": 2,
+    "context": "post-dinner",
+    "instructions": "Stand with feet hip-width apart. Slowly bend forward, letting your head hang. Hold for 30 seconds. Rise slowly.",
+    "benefit": "Calms the nervous system and aids digestion before sleep."
+  },
+  {
+    "id": "ankle-circles",
+    "name": "Ankle Circles",
+    "durationMin": 1,
+    "context": "desk",
+    "instructions": "Sit in your chair. Lift one foot and rotate the ankle 10 times clockwise, then counterclockwise. Switch feet.",
+    "benefit": "Improves circulation in the lower body, complementing hydration."
+  },
+  {
+    "id": "supine-twist",
+    "name": "Gentle Supine Twist",
+    "durationMin": 3,
+    "context": "post-dinner",
+    "instructions": "Lie on your back. Bring knees to chest, then let them fall to one side. Extend arms out. Hold 30 seconds each side.",
+    "benefit": "Massages digestive organs and relieves gas after large meals."
+  },
+  {
+    "id": "478-breathing",
+    "name": "4-7-8 Breathing",
+    "durationMin": 3,
+    "context": "post-dinner",
+    "instructions": "Inhale for 4 counts, hold for 7 counts, exhale for 8 counts. Repeat 4 times.",
+    "benefit": "Calms anxiety and improves sleep quality, which directly improves digestion."
+  },
+  {
+    "id": "seated-spinal-twist",
+    "name": "Seated Spinal Twist",
+    "durationMin": 2,
+    "context": "desk",
+    "instructions": "Sit upright in your chair. Place right hand on left knee, left hand behind you. Twist gently left. Hold 20 seconds. Switch sides.",
+    "benefit": "Stimulates digestive organs and relieves desk-related tension."
+  },
+  {
+    "id": "marching-in-place",
+    "name": "Marching in Place",
+    "durationMin": 5,
+    "context": "post-breakfast",
+    "instructions": "Stand and march in place, lifting knees to hip height. Swing arms naturally. Keep a steady rhythm.",
+    "benefit": "Light cardio that stimulates digestion without being too intense after eating."
+  },
+  {
+    "id": "child-pose",
+    "name": "Child's Pose (Balasana)",
+    "durationMin": 3,
+    "context": "post-dinner",
+    "instructions": "Kneel and sit back on heels. Extend arms forward on the floor. Rest forehead down. Breathe deeply.",
+    "benefit": "Gently compresses the abdomen, aiding digestion and relieving bloating."
+  },
+  {
+    "id": "diaphragmatic-breathing",
+    "name": "Diaphragmatic Breathing",
+    "durationMin": 4,
+    "context": "desk",
+    "instructions": "Place one hand on chest, one on belly. Breathe so only the belly hand rises. Inhale 4 counts, exhale 6 counts.",
+    "benefit": "Activates the vagus nerve, directly improving gut motility and reducing IBS symptoms."
+  },
+  {
+    "id": "standing-side-stretch",
+    "name": "Standing Side Stretch",
+    "durationMin": 2,
+    "context": "post-breakfast",
+    "instructions": "Stand with feet together. Raise right arm overhead and lean left. Hold 20 seconds. Switch sides.",
+    "benefit": "Stretches the sides of the torso, creating space for digestive organs."
+  },
+  {
+    "id": "heel-raises",
+    "name": "Heel Raises",
+    "durationMin": 2,
+    "context": "desk",
+    "instructions": "Stand behind your chair. Hold the back for balance. Rise onto your toes, hold 2 seconds, lower. Repeat 20 times.",
+    "benefit": "Activates the calf muscle pump, improving circulation and reducing post-meal sluggishness."
+  },
+  {
+    "id": "abdominal-massage",
+    "name": "Abdominal Self-Massage",
+    "durationMin": 3,
+    "context": "post-lunch",
+    "instructions": "Lie on your back. Using gentle circular motions, massage your abdomen clockwise (following the direction of digestion). 2 minutes.",
+    "benefit": "Directly stimulates intestinal movement and relieves constipation and bloating."
+  },
+  {
+    "id": "legs-up-wall",
+    "name": "Legs Up the Wall (Viparita Karani)",
+    "durationMin": 5,
+    "context": "post-dinner",
+    "instructions": "Lie on your back near a wall. Extend legs up the wall at 90 degrees. Relax arms at sides. Breathe naturally.",
+    "benefit": "Reverses blood flow, reduces leg swelling, and calms the nervous system before sleep."
+  },
+  {
+    "id": "wrist-circles",
+    "name": "Wrist & Hand Stretches",
+    "durationMin": 2,
+    "context": "desk",
+    "instructions": "Extend arms forward. Rotate wrists 10 times each direction. Then spread fingers wide and make fists 10 times.",
+    "benefit": "Relieves tension from typing and improves circulation in the upper body."
+  },
+  {
+    "id": "box-breathing",
+    "name": "Box Breathing",
+    "durationMin": 4,
+    "context": "desk",
+    "instructions": "Inhale for 4 counts, hold for 4 counts, exhale for 4 counts, hold for 4 counts. Repeat 5 times.",
+    "benefit": "Used by Navy SEALs to calm the nervous system. Reduces cortisol which worsens gut symptoms."
+  }
+]
